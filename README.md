@@ -1,14 +1,17 @@
 <p align="center">
-  <img src="assets/heycc-feature-en.png" alt="HeyCC — Local-First Personal AI Agent for Android" width="100%" />
+  <img src="assets/heycc-feature-en.png" alt="HeyCC — Local-First Personal AI Agent for iOS, iPadOS, Mac &amp; Android" width="100%" />
 </p>
 
 <h1 align="center">HeyCC Community &amp; Releases</h1>
 
 <p align="center">
-  <strong>Local-First Personal AI Agent for Android &amp; iOS — BYOK · Multi-Model · MCP · Material 3 Expressive</strong>
+  <strong>Local-First Personal AI Agent for iOS, iPadOS, Mac &amp; Android — BYOK · Multi-Model · MCP · Native UI</strong>
 </p>
 
 <p align="center">
+  <a href="https://apps.apple.com/app/id6761688334?ct=github_community&mt=8">
+    <img src="https://img.shields.io/badge/App%20Store-iOS%20%C2%B7%20iPadOS%20%C2%B7%20Mac-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download on the App Store (iOS, iPadOS, Mac)" />
+  </a>
   <a href="https://play.google.com/store/apps/details?id=com.zerolong.heycc&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dheycc_community">
     <img src="https://img.shields.io/badge/Google%20Play-HeyCC%20Play%20Edition-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
   </a>
@@ -24,6 +27,7 @@
 </p>
 
 <p align="center">
+  <a href="#platforms">Platforms</a> ·
   <a href="#see-what-heycc-can-do">Gallery</a> ·
   <a href="#english">English</a> ·
   <a href="#简体中文">简体中文</a> ·
@@ -61,10 +65,10 @@
       <sub>Run local shell workflows &amp; connect Streamable HTTP / SSE MCP servers</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/showcase-04-library-ai-keyboard.jpg" alt="Local Knowledge Library & AI Keyboard" width="100%" />
+      <img src="assets/showcase-04-library-goals.jpg" alt="Knowledge Library, Voice Memos &amp; Proactive Goals" width="100%" />
       <br />
-      <strong>Local Library &amp; AI Keyboard</strong><br />
-      <sub>On-device memory, files &amp; AI writing assistance across any app</sub>
+      <strong>Knowledge Library, Voice Memos &amp; Goals</strong><br />
+      <sub>Capture voice notes, organize files &amp; Markdown, and track proactive goals</sub>
     </td>
   </tr>
 </table>
@@ -85,14 +89,24 @@
 
 - **Bring Your Own Key (BYOK)** — Connect directly to **Anthropic Claude**, **Google Gemini**, **OpenAI**, or any OpenAI-compatible endpoint (DeepSeek, OpenRouter, Ollama, self-hosted gateways). Zero middleman relay servers.
 - **Native MCP Client on Mobile** — Connect remote or LAN [Model Context Protocol (MCP)](cookbook/android-mcp-mobile.md) servers and invoke real tools directly from your phone or tablet.
-- **Local-First Privacy** — API keys stay encrypted on-device (Android Keystore); conversations, memory, and workspace files remain local.
-- **Material 3 Expressive + Adaptive Split-View** — Built natively with Jetpack Compose for phones, foldables, and landscape tablets.
+- **Local-First Privacy** — API keys stay encrypted on-device (Apple Keychain & Android Keystore); conversations, memory, voice memos, and workspace files remain local.
+- **Native Adaptive UI** — Built natively with SwiftUI (Liquid Glass) for iPhone, iPad & Mac, and Jetpack Compose (Material 3 Expressive) for Android phones, foldables, and landscape tablets.
 
 ---
 
-## Play Edition vs Power Edition
+<a id="platforms"></a>
 
-HeyCC ships in two Android tracks so you can choose between Google Play convenience and full-power local automation:
+## Platforms (iOS / iPadOS / Mac &amp; Android)
+
+HeyCC is available across Apple platforms and two Android distribution tracks so you can pick the exact setup that fits your workflow:
+
+| Platform / Edition | Distribution | Highlights |
+| :--- | :--- | :--- |
+| **iOS / iPadOS / Mac** | [Apple App Store](https://apps.apple.com/app/id6761688334?ct=github_community&mt=8) | Native SwiftUI & Liquid Glass UI across iPhone, iPad & Apple Silicon Mac · BYOK Multi-Model · Native MCP Client · Embedded Linux Sandbox · Knowledge Library, Voice Memos & Goals |
+| **Android Play Edition** | [Google Play Store](https://play.google.com/store/apps/details?id=com.zerolong.heycc&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dheycc_community) | Native Jetpack Compose & Material 3 Expressive UI · Tablet & Foldable Split-View · BYOK Multi-Model · Native MCP Client · Knowledge Library, Voice Memos & Proactive Goals |
+| **Android Power Edition** | [GitHub Releases](https://github.com/Heycc-app/Heycc-community/releases) / [Obtainium](#obtainium-auto-updates) | Everything in Play Edition + Embedded Linux Sandbox & Extended Shell Tools + Virtual Display & Wireless ADB background UI automation + Signed APK & `SHA256SUMS.txt` |
+
+### Android Play Edition vs Power Edition
 
 | Capability | Play Edition (Google Play) | Power Edition (GitHub APK / Obtainium) |
 | :--- | :---: | :---: |
@@ -100,7 +114,7 @@ HeyCC ships in two Android tracks so you can choose between Google Play convenie
 | **BYOK Multi-Model (Claude / Gemini / OpenAI / Custom)** | Included | Included |
 | **Native Mobile MCP Client (Streamable HTTP / SSE)** | Included | Included |
 | **Material 3 Expressive UI & Tablet Split-View** | Included | Included |
-| **Local Workspace, Memory & File Tools** | Included | Included |
+| **Knowledge Library, Voice Memos & Proactive Goals** | Included | Included |
 | **Embedded Linux Sandbox & Extended Shell Tools** | — | **Included** |
 | **Virtual Display + Wireless ADB UI Automation** | — | **Included** |
 | **Direct Signed APK + SHA-256 Verification** | Managed by Play | **Included** |
@@ -110,8 +124,9 @@ HeyCC ships in two Android tracks so you can choose between Google Play convenie
 ## Quick Start
 
 1. **Install HeyCC**
-   - **Play Edition**: Install from [Google Play](https://play.google.com/store/apps/details?id=com.zerolong.heycc&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dheycc_community).
-   - **Power Edition**: Download `heycc-android-0.0.22-5051.apk` from the [latest GitHub Release](https://github.com/Heycc-app/Heycc-community/releases/tag/android-v0.0.22) and verify with `SHA256SUMS.txt`.
+   - **iOS / iPadOS / Mac**: Download from the [Apple App Store](https://apps.apple.com/app/id6761688334?ct=github_community&mt=8).
+   - **Android Play Edition**: Install from [Google Play](https://play.google.com/store/apps/details?id=com.zerolong.heycc&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dheycc_community).
+   - **Android Power Edition**: Download `heycc-android-0.0.22-5051.apk` from the [latest GitHub Release](https://github.com/Heycc-app/Heycc-community/releases/tag/android-v0.0.22) and verify with `SHA256SUMS.txt`.
 2. **Add Your API Key in 60 Seconds**
    - Follow [Android BYOK 60-Second Setup](cookbook/android-byok-60s-setup.md) to configure Claude, Gemini, OpenAI, or any OpenAI-compatible provider.
 3. **Connect Your Tools**
@@ -163,15 +178,23 @@ This repository is the official public home for **HeyCC** releases, cookbooks, f
   <img src="assets/heycc-feature-zh.png" alt="HeyCC — 本地优先的 Android 个人 AI Agent" width="100%" />
 </p>
 
-**HeyCC** 是一款原生、本地优先（Local-First）的个人 AI Agent，支持自带 API Key（BYOK）、多模型切换、原生 MCP 工具调用与 Material 3 Expressive 设计语言。
+**HeyCC** 是一款原生、本地优先（Local-First）的个人 AI Agent，支持 **iOS / iPadOS / Mac** 与 **Android**，提供自带 API Key（BYOK）、多模型切换、原生 MCP 工具调用与各平台原生设计体验（SwiftUI Liquid Glass / Material 3 Expressive）。
+
+### 全平台获取（iOS / iPadOS / Mac 与 Android）
+
+| 平台 / 版本 | 获取渠道 | 核心特性 |
+| :--- | :--- | :--- |
+| **iOS / iPadOS / Mac** | [Apple App Store](https://apps.apple.com/app/id6761688334?ct=github_community&mt=8) | 原生 SwiftUI 与 Liquid Glass 体验，支持 iPhone / iPad / Apple Silicon Mac · BYOK 多模型 · 原生 MCP · 内置 Linux 沙箱 · 知识库、语音备忘与目标追踪 |
+| **Android Play 版** | [Google Play 商店](https://play.google.com/store/apps/details?id=com.zerolong.heycc&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dheycc_community) | 原生 Jetpack Compose 与 Material 3 Expressive · 平板/折叠屏分栏 · BYOK 多模型 · 原生 MCP · 知识库、语音备忘与主动目标追踪 |
+| **Android Power 版** | [GitHub Releases](https://github.com/Heycc-app/Heycc-community/releases) / Obtainium | 包含 Play 版全部能力 + 内置 Linux 沙箱与扩展 Shell 工具 + 虚拟屏幕与无线 ADB 后台自动化 + 官方签名 APK 与 SHA-256 校验 |
 
 ### 核心能力一览
 
 - **BYOK 多模型与自定义助手**：直连 **Claude、Gemini、OpenAI** 及任意 OpenAI 兼容接口（DeepSeek、OpenRouter、Ollama、自建网关等），无中间转发服务器。
 - **Power 版虚拟屏幕与无线 ADB**：在独立虚拟屏幕中运行后台 UI 自动化，不打断你的主屏幕操作。
 - **内置 Linux 沙箱与原生 MCP 客户端**：在移动端运行本地 Shell 工具链，并通过 Streamable HTTP / SSE 直连远程或局域网 MCP 服务器。
-- **本地知识库与 AI 输入法**：API Key 使用 Android Keystore 本地加密存储，对话历史、记忆、工作区文件全部留在本机，并可在任意应用中随时呼出 AI 辅助写作。
-- **横屏平板与折叠屏分栏体验**：基于 Jetpack Compose 与 Material 3 Expressive 原生构建，自动适配手机、折叠屏与横屏平板。
+- **本地知识库、语音备忘与目标追踪**：API Key 使用设备安全存储（Apple Keychain / Android Keystore）本地加密，对话历史、记忆、语音备忘、Markdown 笔记与工作区文件全部留在本机，并支持主动目标与日程进度追踪。
+- **横屏平板与折叠屏分栏体验**：基于 Jetpack Compose 与 Material 3 Expressive 原生构建，自动适配手机、折叠屏与横屏平板；Apple 端原生适配 iPhone、iPad 与 Mac。
 
 <p align="center">
   <img src="assets/heycc-tablet-zh.png" alt="HeyCC 横屏平板分栏体验展示" width="92%" />
@@ -192,8 +215,9 @@ This repository is the official public home for **HeyCC** releases, cookbooks, f
 ### 快速上手与 Obtainium 自动更新
 
 1. **安装应用**：
-   - **Play 版**：前往 [Google Play](https://play.google.com/store/apps/details?id=com.zerolong.heycc&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dheycc_community) 安装。
-   - **Power 版**：在 [GitHub Releases (`android-v0.0.22`)](https://github.com/Heycc-app/Heycc-community/releases/tag/android-v0.0.22) 下载 `heycc-android-0.0.22-5051.apk`，并通过 `SHA256SUMS.txt` 校验完整性。
+   - **iOS / iPadOS / Mac**：前往 [Apple App Store](https://apps.apple.com/app/id6761688334?ct=github_community&mt=8) 下载安装。
+   - **Android Play 版**：前往 [Google Play](https://play.google.com/store/apps/details?id=com.zerolong.heycc&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dheycc_community) 安装。
+   - **Android Power 版**：在 [GitHub Releases (`android-v0.0.22`)](https://github.com/Heycc-app/Heycc-community/releases/tag/android-v0.0.22) 下载 `heycc-android-0.0.22-5051.apk`，并通过 `SHA256SUMS.txt` 校验完整性。
 2. **使用 Obtainium 自动更新**：导入仓库根目录的 [`obtainium-heycc-android.json`](obtainium-heycc-android.json)，或手动填写源地址 `https://github.com/Heycc-app/Heycc-community` 与过滤正则 `heycc-android-.*\.apk`。
 3. **实战指南（Cookbook）**：
    - [60 秒完成 Android BYOK 配置](cookbook/android-byok-60s-setup.md)
