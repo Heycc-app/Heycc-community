@@ -24,11 +24,55 @@
 </p>
 
 <p align="center">
+  <a href="#see-what-heycc-can-do">Gallery</a> ·
   <a href="#english">English</a> ·
   <a href="#简体中文">简体中文</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="cookbook/android-byok-60s-setup.md">Cookbook</a> ·
   <a href="https://github.com/Heycc-app/Heycc-community/releases">Releases</a>
+</p>
+
+---
+
+<a id="see-what-heycc-can-do"></a>
+
+## See What HeyCC Can Do · 核心能力一览
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/showcase-01-byok-assistants.jpg" alt="BYOK Multi-Model & Custom Assistants" width="100%" />
+      <br />
+      <strong>BYOK Multi-Model &amp; Assistants</strong><br />
+      <sub>Direct Claude, Gemini, OpenAI &amp; Ollama · Zero middleman relay</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/showcase-02-power-virtual-display.jpg" alt="Power Edition Virtual Display & Wireless ADB Automation" width="100%" />
+      <br />
+      <strong>Power Edition: Virtual Display &amp; ADB</strong><br />
+      <sub>Background UI automation in an isolated display without taking over your screen</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/showcase-03-linux-mcp.jpg" alt="Embedded Linux Sandbox & Native Mobile MCP Client" width="100%" />
+      <br />
+      <strong>Embedded Linux Sandbox &amp; Native MCP</strong><br />
+      <sub>Run local shell workflows &amp; connect Streamable HTTP / SSE MCP servers</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/showcase-04-library-ai-keyboard.jpg" alt="Local Knowledge Library & AI Keyboard" width="100%" />
+      <br />
+      <strong>Local Library &amp; AI Keyboard</strong><br />
+      <sub>On-device memory, files &amp; AI writing assistance across any app</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/heycc-tablet-en.png" alt="HeyCC Landscape Tablet & Foldable Split-View" width="92%" />
+  <br />
+  <strong>Landscape Tablet &amp; Foldable Split-View</strong> — <em>Adaptive Material 3 Expressive two-pane workspace for wide screens</em>
 </p>
 
 ---
@@ -60,16 +104,6 @@ HeyCC ships in two Android tracks so you can choose between Google Play convenie
 | **Embedded Linux Sandbox & Extended Shell Tools** | — | **Included** |
 | **Virtual Display + Wireless ADB UI Automation** | — | **Included** |
 | **Direct Signed APK + SHA-256 Verification** | Managed by Play | **Included** |
-
----
-
-## Landscape Tablet & Foldable Split-View
-
-Built for wide screens with an adaptive two-pane layout — browse conversations on the left while working with rich responses, tool calls, and workspace artifacts on the right.
-
-<p align="center">
-  <img src="assets/heycc-tablet-en.png" alt="HeyCC Landscape Tablet Split-View Showcase" width="90%" />
-</p>
 
 ---
 
@@ -131,15 +165,16 @@ This repository is the official public home for **HeyCC** releases, cookbooks, f
 
 **HeyCC** 是一款原生、本地优先（Local-First）的个人 AI Agent，支持自带 API Key（BYOK）、多模型切换、原生 MCP 工具调用与 Material 3 Expressive 设计语言。
 
-### 核心特性
+### 核心能力一览
 
-- **BYOK 自带密钥，直连模型**：支持 **Claude、Gemini、OpenAI** 及任意 OpenAI 兼容接口（DeepSeek、OpenRouter、Ollama、自建网关等），无中间转发服务器。
-- **移动端原生 MCP 客户端**：通过 Streamable HTTP / SSE 直连远程或局域网 MCP 服务器，在手机与平板上安全调用真实工具。
-- **本地优先隐私架构**：API Key 使用 Android Keystore 本地加密存储，对话历史、记忆与工作区文件均保留在设备本地。
+- **BYOK 多模型与自定义助手**：直连 **Claude、Gemini、OpenAI** 及任意 OpenAI 兼容接口（DeepSeek、OpenRouter、Ollama、自建网关等），无中间转发服务器。
+- **Power 版虚拟屏幕与无线 ADB**：在独立虚拟屏幕中运行后台 UI 自动化，不打断你的主屏幕操作。
+- **内置 Linux 沙箱与原生 MCP 客户端**：在移动端运行本地 Shell 工具链，并通过 Streamable HTTP / SSE 直连远程或局域网 MCP 服务器。
+- **本地知识库与 AI 输入法**：API Key 使用 Android Keystore 本地加密存储，对话历史、记忆、工作区文件全部留在本机，并可在任意应用中随时呼出 AI 辅助写作。
 - **横屏平板与折叠屏分栏体验**：基于 Jetpack Compose 与 Material 3 Expressive 原生构建，自动适配手机、折叠屏与横屏平板。
 
 <p align="center">
-  <img src="assets/heycc-tablet-zh.png" alt="HeyCC 横屏平板分栏体验展示" width="90%" />
+  <img src="assets/heycc-tablet-zh.png" alt="HeyCC 横屏平板分栏体验展示" width="92%" />
 </p>
 
 ### Play 版 vs Power 版对比

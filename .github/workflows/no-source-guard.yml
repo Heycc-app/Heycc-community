@@ -1,0 +1,34 @@
+name: Zero-Source-Code Guard
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  no-source-code:
+    name: Verify Repository Is 100% Source-Free
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Reject tracked source-code files
+        run: |
+          set -euo pipefail
+
+          FORBIDDEN_PATTERN='(\.(swift|kt|kts|java|c|cc|cpp|h|hpp|m|mm|gradle|pbxproj|xcodeproj|xcworkspace|go|rs|py|ts|tsx|js)$|\.(xcodeproj|xcworkspace)/)'
+
+          VIOLATIONS=$(git ls-files | grep -iE "$FORBIDDEN_PATTERN" || true)
+
+          if [ -n "$VIOLATIONS" ]; then
+            echo "::error::Forbidden source-code files detected in public community repository!"
+            echo "This repository is strictly for releases, docs, cookbooks, and visual assets."
+            echo "Offending tracked files:"
+            echo "$VIOLATIONS"
+            exit 1
+          fi
+
+          echo "PASS: All $(git ls-files | wc -l | tr -d ' ') tracked files are source-free."
